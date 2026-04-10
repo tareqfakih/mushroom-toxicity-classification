@@ -1,2 +1,2 @@
-# mushroom-toxicity-classification
-Machine learning classification project using the UCI Mushroom dataset to predict mushroom toxicity with KNN, Decision Tree, and Naive Bayes, including feature selection, PCA, and hyperparameter tuning.
+# Mushroom Toxicity Classification
+This project applies supervised machine learning techniques to classify mushrooms as edible or poisonous using the UCI Mushroom dataset. The workflow includes preprocessing, hyperparameter tuning, mutual information feature selection, and PCA-based dimensionality reduction, with comparative evaluation across KNN, Decision Tree, and Naive Bayes models. The best-performing models achieved perfect classification performance on the test set, with strong results maintained even after dimensionality reduction.
